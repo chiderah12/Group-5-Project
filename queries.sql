@@ -1,3 +1,5 @@
+USE hospital_database;
+
 -- specialists for Asthma
 SELECT d.doctor_id, d.first_name, d.last_name, dis.disease_name
 FROM doctors d

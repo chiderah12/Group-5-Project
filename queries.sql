@@ -1,10 +1,3 @@
--- specialists for Asthma
-SELECT d.doctor_id, d.first_name, d.last_name, dis.disease_name
-FROM doctors d
-INNER JOIN doctor_disease dd ON d.doctor_id = dd.doctor_id
-INNER JOIN diseases dis ON dd.disease_id = dis.disease_id
-WHERE dis.disease_name = 'Asthma';
-
 -- lab results for over 60s
 select l.lab_result_id, p.first_name, p.last_name, p.date_of_birth, l.test_type, l.test_result, l.test_date
 from lab_results l

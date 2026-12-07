@@ -58,27 +58,26 @@ The database consisted of the following tables;
 | `diseases` | Stores ID numbers for known diseases in these hospitals |
 | `prescriptions` | Records prescription ID numbers, patient affected, doctor advised, medication prescribed and date |
 | `appointments` | Stores a record of upcoming appointments within the next 3 months: appointment ID, patient, doctor and date+time of the appointment |
-| `labresults` | Stores a record of lab tests run for a specific hospital. Includes patient and doctor information, test type, result and date conducted |
+| `lab_results` | Stores a record of lab tests run for a specific hospital. Includes patient and doctor information, test type, result and date conducted |
 | `doctor_disease` | Lists which doctor specialises in which known disease |
 | `disease_medication` | Lists the medications associated with known diseases |
 
 ---
 
-# Entity Relationship Diagram (ERD)
+## Entity Relationship Diagram (ERD)
 
+### Purpose
+The ERD is the planning and design document for the hospital database. It illustrates the database tables, their attributes, primary keys, foreign keys and the relationships between different entities.
 
-## Purpose
-The ERD is the planning and design document for the hospital database. It illustrates the database tables, their attributes, primary keys, foreign keys and the relationships between different entities. The diagram helps explain how information relating to hospitals, doctors, patients, appointments, diseases, medications, prescriptions and laboratory results is organised and connected.
-
-## How the ERD was created
+### How the ERD was created
 1. The database was imported into MySQL Workbench 8.0.
 2. The schema containing the hospital tables was selected.
 3. **Database → Reverse Engineer** was used to generate the ERD from the existing database, so the diagram matches the implemented tables, keys and relationships.
 4. The tables, columns and keys were reviewed, and the relationship lines were checked against the brief.
 5. The tables were arranged so the relationships are easy to read, and a title and legend were added.
-6. The diagram was exported as `ERD_FINAL_1.pdf` and saved in the repository.
+6. The diagram was exported as ERD_FINAL_1.pdf and saved in the repository.
 
-## Tables
+### Tables
 
 | Table | Purpose | Keys |
 |---|---|---|
@@ -93,10 +92,10 @@ The ERD is the planning and design document for the hospital database. It illust
 | `appointments` | Scheduled appointments for a patient with a doctor | PK `appointment_id`; FKs `patient_id`, `doctor_id` |
 | `lab_results` | Test type, result and date for a patient, requested by a doctor | PK `lab_result_id`; FKs `patient_id`, `doctor_id` |
 
-## Relationships
+### Relationships
 Every relationship is enforced in MySQL as a foreign key constraint.
 
-**One-to-many**
+One-to-many
 
 | One | Many | Foreign key |
 |---|---|---|
@@ -112,13 +111,13 @@ Every relationship is enforced in MySQL as a foreign key constraint.
 
 Each doctor works at one hospital, and each patient is registered with one doctor.
 
-**Many-to-many (through junction tables)**
-- **Doctors ↔ Diseases** through `doctor_disease`.
-- **Diseases ↔ Medications** through `disease_medication`.
+Many-to-many (through junction tables)
+- Doctors ↔ Diseases through `doctor_disease`.
+- Diseases ↔ Medications through `disease_medication`.
 
 A many-to-many relationship cannot be stored directly in one table. Each junction table splits it into two one-to-many relationships, using its two foreign keys together as a composite primary key.
 
-## Data types and naming
+### Data types and naming
 - Table names are lowercase snake_case (for example `lab_results`).
 - Primary keys are named `<table>_id`, and foreign keys use the same name as the key they reference.
 - IDs are `VARCHAR(10)`, names and addresses are `VARCHAR`, dates are `DATE`, appointment times are `DATETIME`, bed count is `INT`, and the emergency service flag is `TINYINT(1)` (1 = available, 0 = unavailable).

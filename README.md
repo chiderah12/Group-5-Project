@@ -121,4 +121,4 @@ A many-to-many relationship cannot be stored directly in one table. Each junctio
 - Table names are lowercase snake_case (for example `lab_results`).
 - Primary keys are named `<table>_id`, and foreign keys use the same name as the key they reference.
 - IDs are `VARCHAR(10)`, names and addresses are `VARCHAR`, dates are `DATE`, appointment times are `DATETIME`, bed count is `INT`, and the emergency service flag is `TINYINT(1)` (1 = available, 0 = unavailable).
-- `hospital_name` is `UNIQUE`, and all columns are `NOT NULL` except `accreditation_date`.
+- `hospital_name` is unique, and all columns are (NOT NULL) except `accreditation_date`.

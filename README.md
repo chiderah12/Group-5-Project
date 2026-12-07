@@ -66,8 +66,11 @@ The database consisted of the following tables;
 
 ## Entity Relationship Diagram (ERD)
 
+
 ### Purpose
 The ERD is the planning and design document for the hospital database. It illustrates the database tables, their attributes, primary keys, foreign keys and the relationships between different entities.
+
+---
 
 ### How the ERD was created
 1. The database was imported into MySQL Workbench 8.0.
@@ -77,20 +80,7 @@ The ERD is the planning and design document for the hospital database. It illust
 5. The tables were arranged so the relationships are easy to read, and a title and legend were added.
 6. The diagram was exported as ERD_FINAL_1.pdf and saved in the repository.
 
-### Tables
-
-| Table | Purpose | Keys |
-|---|---|---|
-| `hospitals` | Name (unique), address, bed count, type, accreditation status and date, emergency service availability | PK `hospital_id` |
-| `doctors` | Doctor details and the hospital they work at | PK `doctor_id`; FK `hospital_id` |
-| `patients` | Patient details and the one doctor they are registered with | PK `patient_id`; FK `doctor_id` |
-| `medications` | List of medications | PK `medication_id` |
-| `prescriptions` | One medication for one patient, prescribed by one doctor on a date | PK `prescription_id`; FKs `patient_id`, `doctor_id`, `medication_id` |
-| `diseases` | List of diseases | PK `disease_id` |
-| `doctor_disease` | Which doctors specialise in which diseases | Composite PK (`doctor_id`, `disease_id`) |
-| `disease_medication` | Which medications treat which diseases | Composite PK (`disease_id`, `medication_id`) |
-| `appointments` | Scheduled appointments for a patient with a doctor | PK `appointment_id`; FKs `patient_id`, `doctor_id` |
-| `lab_results` | Test type, result and date for a patient, requested by a doctor | PK `lab_result_id`; FKs `patient_id`, `doctor_id` |
+---
 
 ### Relationships
 Every relationship is enforced in MySQL as a foreign key constraint.
@@ -116,6 +106,8 @@ Many-to-many (through junction tables)
 - Diseases ↔ Medications through `disease_medication`.
 
 A many-to-many relationship cannot be stored directly in one table. Each junction table splits it into two one-to-many relationships, using its two foreign keys together as a composite primary key.
+
+---
 
 ### Data types and naming
 - Table names are lowercase snake_case (for example `lab_results`).

@@ -25,28 +25,31 @@ The main objectives of this task were:
 Included in Group 5's GitHub;
 - Team Portfolio: meeting minutes and agendas
 - Planning documents
+- CSV dataset tables
 - MySQL database
-- FILL IN
-- FILL IN
+- SQL queries
 - AI declaration
 
 ---
 
 ## Contributions
-As part of our collaborative coding project, we each took on individual roles to ensure the smooth completion of the project.
+As part of our collaborative coding project, we each took on individual roles to ensure the smooth completion of the project. By distributing tasks across the team, we were able to approach the project in a structured and efficient manner, from database design through to query development and testing. The following section provides an overview of each member's contributions and the work they completed throughout the project.
+
 | Name(s) | Responsibilities |
 |---------|------------------|
-| Maryam | Documentation: Meeting minutes and agendas |
 | Chidera | Create group repository |
-| Sona | Curate the ERD |
-| Maryam | Generate the datasets |
+| Chidera, Mahesh, Manasi | Work on developing MySQL queries |
 | Manasi | Create hospital database on SQL |
-| Manasi, Chidera, Mahesh | Work on developing MySQL queries |
+| Maryam | Documentation: Meeting minutes, agendas, action plan |
+| Maryam | Generate the datasets |
 | Maryam, Sona | Responsibility over Readme file |
+| Sona | Curate the ERD | 
 
 ---
 
 ## Database Structure
+A well-designed database structure is essential for ensuring data consistency, reducing redundancy, and supporting efficient data retrieval. The ERD developed for this project provides a visual representation of the entities and relationships within the healthcare database, serving as the blueprint for its implementation and subsequent analysis.
+
 The database consisted of the following tables;
 
 | Table Name | Purpose |
@@ -65,9 +68,6 @@ The database consisted of the following tables;
 ---
 
 ## Entity Relationship Diagram (ERD)
-
-
-### Purpose
 The ERD is the planning and design document for the hospital database. It illustrates the database tables, their attributes, primary keys, foreign keys and the relationships between different entities.
 
 ---
@@ -114,3 +114,17 @@ A many-to-many relationship cannot be stored directly in one table. Each junctio
 - Primary keys are named `<table>_id`, and foreign keys use the same name as the key they reference.
 - IDs are `VARCHAR(10)`, names and addresses are `VARCHAR`, dates are `DATE`, appointment times are `DATETIME`, bed count is `INT`, and the emergency service flag is `TINYINT(1)` (1 = available, 0 = unavailable).
 - `hospital_name` is unique, and all columns are (NOT NULL) except `accreditation_date`.
+
+---
+
+## Flowchart/Pseudocode
+EDIT; The following section outlines the pseudocode created to plan the project's database operations and SQL queries. The pseudocode provides a clear representation of the intended logic and workflow before implementation, helping to organise and validate the proposed solutions.
+
+WRITE HERE EXPLANATION
+
+---
+
+## SQL Queries
+EDIT; The following section presents the SQL queries contributed by each team member. For each query, a brief explanation is provided to describe its purpose, logic, and the information it retrieves from the database.
+
+WRITE HERE EXPLANATION FOR EACH SQL QUERY

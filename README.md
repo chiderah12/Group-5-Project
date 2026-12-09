@@ -126,7 +126,7 @@ WRITE HERE EXPLANATION
 ---
 
 ## SQL Queries
-EDIT; The following section presents the SQL queries contributed by each team member. For each query, a brief explanation is provided to describe its purpose, and the information it retrieves from the database.
+The following section presents the SQL queries contributed by each team member. For each query, a brief explanation is provided to describe its purpose, and the information it retrieves from the database.
 
 USE hospital_database;
 Query 1: This query prints a list of all doctors based at a particular hospital.

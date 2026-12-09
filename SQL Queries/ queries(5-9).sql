@@ -53,3 +53,17 @@ WHERE h.hospital_type = 'Teaching'
   AND h.accreditation_date BETWEEN '2015-01-01' AND '2024-12-31'
 ORDER BY h.hospital_name, d.last_name;
 
+-- List all patients who may have a particular disease 
+-- based on which medication they have been prescribed
+
+SELECT DISTINCT p.patient_id,
+       CONCAT(p.first_name, ' ', p.last_name) AS patient_name,
+       ds.disease_name
+FROM patients p
+JOIN prescriptions pr ON p.patient_id = pr.patient_id
+JOIN medications m ON pr.medication_id = m.medication_id
+JOIN disease_medication dm ON m.medication_id = dm.medication_id
+JOIN diseases ds ON dm.disease_id = ds.disease_id
+WHERE ds.disease_name = 'Type 2 Diabetes'
+ORDER BY patient_name;
+        

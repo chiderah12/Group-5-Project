@@ -23,7 +23,7 @@ The main objectives of this task were:
 
 ### GitHub
 Included in Group 5's GitHub;
-- Team Portfolio: meeting minutes and agendas
+- Team Portfolio: meeting minutes, agendas, action plan
 - Planning documents
 - CSV dataset tables
 - MySQL database
@@ -42,7 +42,8 @@ As part of our collaborative coding project, we each took on individual roles to
 | Manasi | Create hospital database on SQL |
 | Maryam | Documentation: Meeting minutes, agendas, action plan |
 | Maryam | Generate the datasets |
-| Maryam, Sona | Responsibility over Readme file |
+| Maryam, Sona, Chidera | Responsibility over Readme file |
+| Manasi, Sona | Create pseudocode |
 | Sona | Curate the ERD | 
 
 ---

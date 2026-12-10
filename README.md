@@ -21,10 +21,10 @@ The main objectives of this task were:
 
 ---
 
-### Repository Structure and Usage
+## Repository Structure and Usage
 The repository has been organised to separate project documentation, datasets, database scripts, and supporting materials. 
 
-#### GitHub Repository
+### GitHub Repository
 Included in Group 5's Repository;
 - Team Portfolio: meeting minutes, agendas, action plan
 - Planning documents
@@ -46,7 +46,7 @@ The key files and folders are outlined below:
 | datasets/CSV files/ | CSV files used to populate the database tables |
 | AI Declaration/ | Student Generative AI Declaration Form submitted as part of the assessment requirements | 
 
-### Running the Databasse on SQL
+### Running the Database on SQL
 
 To recreate the database:
 

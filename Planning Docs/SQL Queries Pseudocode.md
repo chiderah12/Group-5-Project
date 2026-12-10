@@ -1,3 +1,48 @@
+## Query 1: Display Doctors at a Particular Hospital
+```
+BEGIN
+  SET hospital ID to H006
+  RETRIEVE all doctor records from the doctors table
+  WHERE hospital ID matches H006
+  DISPLAY the list of doctors
+END
+```
+
+## Query 2: Display Prescriptions for a Particular Patient
+```
+BEGIN
+  SET patient ID to 106
+  RETRIEVE all prescription records from the prescriptions table
+  WHERE patient ID matches 106
+  ARRANGE the prescription records by prescription date
+  DISPLAY the list of prescriptions
+END
+```
+
+## Query 3: Display Prescriptions Prescribed by a Particular Doctor
+```
+BEGIN
+  SET doctor ID to D061
+  RETRIEVE all prescription records from the prescriptions table
+  WHERE doctor ID matches D061
+  DISPLAY the list of prescriptions
+END
+```
+
+## Query 4: Display All Prescriptions in Alphabetical Order of Patient Name
+```
+BEGIN
+  RETRIEVE patient first name and last name, medication name and prescription date
+  LINK the prescriptions table with the patients table
+  USING patient ID
+  LINK the prescriptions table with the medications table
+  USING medication ID
+  ARRANGE the records alphabetically by patient last name
+  THEN by patient first name
+  DISPLAY patient name, medication name and prescription date
+END
+```
+
 ## Query 5: Add a new patient registered with a doctor
 ```
 BEGIN

@@ -1,13 +1,12 @@
 # SQL Queries Execution Guide
 
-This directory contains the 19 analytical and operational SQL queries developed for `hospital_database`, along with a pre-flight data integrity script.
+This directory contains the 19 analytical and operational SQL queries developed for `hospital_database`.
 
 ## Recommended Execution Order
 
-1. **`verification_checks.sql`** — Run first to confirm row counts, referential integrity, and domain constraints across all 10 tables.
-2. **`queries1-4.sql`** — Basic retrieval and sorting queries (doctors by hospital, prescriptions by patient/doctor).
-3. **`queries_5-9.sql`** — Data modification (`INSERT`/`UPDATE`) and multi-table `JOIN` queries.
-4. **`queries_10-19.sql`** — Advanced filtering, aggregation, subqueries, and hospital-level analytics.
+1. **`queries1-4.sql`** — Basic retrieval and sorting queries (doctors by hospital, prescriptions by patient/doctor).
+2. **`queries_5-9.sql`** — Data modification (`INSERT`/`UPDATE`) and multi-table `JOIN` queries.
+3. **`queries_10-19.sql`** — Advanced filtering, aggregation, subqueries, and hospital-level analytics.
 
 ## Notes for MySQL Workbench Users
 

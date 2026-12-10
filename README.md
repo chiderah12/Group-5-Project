@@ -72,8 +72,6 @@ The key files and folders are outlined below:
 | TeamPortfolio/minutes/ | Meeting minutes documenting team discussions and decisions |
 | Planning Docs/ERD/ | Entity Relationship Diagram and supporting database design documentation |
 | Planning Docs/SQL Queries Pseudocode.md | Planning documents outlining the logic and structure of the SQL solutions |
-| Planning Docs/data_dictionary.md | Complete schema reference detailing all 10 tables, data types, and key constraints |
-| SQL Queries/verification_checks.sql | Standalone MySQL script to validate row counts, foreign keys, and data integrity |
 | datasets/hospital_database.sql/ | MySQL script used to create and populate the hospital management database |
 | datasets/CSV files/ | CSV files used to populate the database tables |
 | AI Declaration/ | Student Generative AI Declaration Form submitted as part of the assessment requirements | 

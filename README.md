@@ -6,7 +6,7 @@ Link to GitHub Repository: https://github.com/chiderah12/Group-5-Project.git
 ## Project Overview
 This project is Group 5's submission for the HPDM172 Computational Skills for Health and Life Sciences module.
 
-The project aimed to design and implement a relational hospital management database using MySQL, and curated the journey on GitHub. The database was created to model real-world regional-hospital records by storing and managing information relating to hospitals, doctors, patients, medications, prescriptions, diseases, appointments and laboratory results.
+The project aimed to design and implement a relational hospital management database using MySQL, and curated the journey on GitHub. The mock database was created to model real-world regional-hospital records by storing and managing information relating to hospitals, doctors, patients, medications, prescriptions, diseases, appointments and laboratory results. All information is ficitional.
 
 The completed database supports a range of analytical and management tasks through SQL queries that retrieve, update, and analyse healthcare data.
 
@@ -42,10 +42,11 @@ The following section provides an overview of each member's contributions and th
 |---------|------------------|
 | Student1 | Create group repository |
 | Student1, Student2, Student3 | Develop MySQL queries |
-| Student3 | Manage database setup on SQL |
+| Student1, Student4, Student5 | Create README file |
+| Student3 | Manage database setup on SQL (incl data validation/errror correction) |
+| Student3 | Create flowcharts|
 | Student4 | Documentation: Meeting minutes, agendas, action plan |
 | Student4 | Generate datasets |
-| Student1, Student4, Student5 | Create README file |
 | Student2, Student3, Student5 | Create pseudocode |
 | Student5 | Create ERD | 
 
@@ -56,6 +57,7 @@ The repository has been organised to separate project documentation, datasets, d
 
 ### GitHub Repository
 Included in Group 5's Repository;
+- README file
 - Team Portfolio: meeting minutes, agendas, action plan
 - Planning documents
 - CSV dataset tables
@@ -70,9 +72,9 @@ The key files and folders are outlined below:
 | README.md | Project documentation, including database design, contributions, and SQL query explanations |
 | TeamPortfolio/agendas/ | Meeting agendas outlining discussion topics and task planning |
 | TeamPortfolio/minutes/ | Meeting minutes documenting team discussions and decisions |
-| Planning Docs/ERD/ | Entity Relationship Diagram and supporting database design documentation |
+| Planning Docs/ERD_FINAL_1 | Entity Relationship Diagram and supporting database design documentation |
 | Planning Docs/SQL Queries Pseudocode.md | Planning documents outlining the logic and structure of the SQL solutions |
-| datasets/hospital_database.sql/ | MySQL script used to create and populate the hospital management database |
+| datasets/hospital_database.sql | MySQL script used to create and populate the hospital management database |
 | datasets/CSV files/ | CSV files used to populate the database tables |
 | AI Declaration/ | Student Generative AI Declaration Form submitted as part of the assessment requirements | 
 

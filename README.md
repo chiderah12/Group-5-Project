@@ -21,14 +21,40 @@ The main objectives of this task were:
 
 ---
 
-### GitHub
-Included in Group 5's GitHub;
+### Repository Structure and Usage
+The repository has been organised to separate project documentation, datasets, database scripts, and supporting materials. 
+
+#### GitHub Repository
+Included in Group 5's Repository;
 - Team Portfolio: meeting minutes, agendas, action plan
 - Planning documents
 - CSV dataset tables
 - MySQL database
 - SQL queries
 - AI declaration
+
+The key files and folders are outlined below:
+
+| Folder/File | Description |
+|---------|------------------|
+| README.md | Project documentation, including database design, contributions, and SQL query explanations |
+| TeamPortfolio/agendas/| Project documentation, including database design, contributions, and SQL query explanations |
+| TeamPortfolio/minutes/ | Meeting minutes documenting team discussions and decisions |
+| Planning Docs/ERD/ | Entity Relationship Diagram and supporting database design documentation |
+| Planning Docs/ SQL Queries Pseudocode | Planning documents outlining the logic and structure of the SQL solutions |
+| datasets/hospital_database.sql/ | MySQL script used to create and populate the hospital management database |
+| datasets/CSV files/ | CSV files used to populate the database tables |
+| AI Declaration/ | Student Generative AI Declaration Form submitted as part of the assessment requirements | 
+
+### Running the Databasse on SQL
+
+To recreate the database:
+
+1. Open MySQL Workbench
+2. Create a new schema called hospital_database
+3. Execute the hospital_database.sql script
+4. Import the CSV datasets where required
+5. Run the SQL queries included in this README to reproduce the outputs and analysis generated during the project
 
 ---
 
@@ -38,13 +64,13 @@ As part of our collaborative coding project, we each took on individual roles to
 | Name(s) | Responsibilities |
 |---------|------------------|
 | Chidera | Create group repository |
-| Chidera, Mahesh, Manasi | Work on developing MySQL queries |
-| Manasi | Create hospital database on SQL |
+| Chidera, Mahesh, Manasi | Develop MySQL queries |
+| Manasi | Manage database setup on SQL |
 | Maryam | Documentation: Meeting minutes, agendas, action plan |
-| Maryam | Generate the datasets |
-| Maryam, Sona, Chidera | Responsibility over Readme file |
+| Maryam | Generate datasets |
+| Maryam, Sona, Chidera | Create README file |
 | Manasi, Sona | Create pseudocode |
-| Sona | Curate the ERD | 
+| Sona | Create ERD | 
 
 ---
 

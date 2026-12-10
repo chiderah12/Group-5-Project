@@ -1,0 +1,126 @@
+Pseudocode - Queries 10 to 19
+(doing the second half first because these looked more interesting, will add 1-9 later)
+(also not 100% sure if pseudocode for SQL is supposed to look like this so just writing out the steps how I think about them)
+
+---
+Query 10 - doctors who treat Asthma
+Note: had to double check the ERD for this because doctors doesn't link straight to diseases, it goes through doctor_disease
+
+START
+  grab doctors, doctor_disease, and diseases tables
+  join doctors and doctor_disease on doctor_id
+  join doctor_disease and diseases on disease_id
+  filter where disease_name = 'Asthma'
+  show doctor_id, first_name, last_name, disease_name
+END
+// only returns 1 doctor (George Cole) which felt weird at first but checked the data and yeah that's right
+
+---
+Query 11 - lab results for patients over 60
+1. open lab_results and patients, join them using patient_id
+2. for every row:
+     rough_age = current year - year of date_of_birth
+     if rough_age > 60 then
+        keep it
+     end if
+3. print lab_result_id, first_name, last_name, date_of_birth, test_type, test_result, test_date
+
+Note: just subtracting years instead of checking exact month/day because it's way simpler and still works for the brief. Might tweak later if we have time.
+
+---
+Query 12 - appointments for one patient
+// spent way too long wondering why this returned 0 rows before realising IDs are P001 not P0001
+
+START
+  get appointments, patients, doctors
+  join appointments -> patients (patient_id)
+  join appointments -> doctors (doctor_id)
+  only keep rows where patient_id = 'P001'
+  sort by appointment_datetime (earliest first)
+  display appointment_id, patient first & last name, doctor first & last name, appointment_datetime
+END
+
+---
+Query 13 - appointments for one doctor
+Literally the exact same idea as Q12 just flipped around for a doctor instead:
+- join appointments, doctors, and patients
+- filter where doctor_id = 'D001'
+- sort by appointment_datetime ascending
+- output appointment_id, doctor first_name & last_name, patient first_name & last_name, appointment_datetime
+
+---
+Query 14 - prescriptions at Riverside University Hospital
+Note: forgot the "University" part the first time I tested this and got an empty table lol
+Also brief says 4 columns only so have to combine first + last names
+
+START
+  open prescriptions, medications, doctors, patients, hospitals (5 tables total, bit messy)
+  join prescriptions to medications on medication_id
+  join prescriptions to doctors on doctor_id
+  join prescriptions to patients on patient_id
+  join doctors to hospitals on hospital_id
+  IF hospital_name = 'Riverside University Hospital' THEN
+      join doctor first_name + space + last_name -> call it doctor_name
+      join patient first_name + space + last_name -> call it patient_name
+      keep row
+  END IF
+  sort alphabetically by medication_name
+  print medication_name, doctor_name, patient_name, hospital_name
+END
+
+---
+Query 15 - lab results from hospitals accredited between 2013 and 2020
+# quick reminder: MySQL needs a space after -- for comments or it crashes, learned that the hard way on this one
+
+1. join lab_results to doctors (doctor_id)
+2. join doctors to hospitals (hospital_id)
+3. check accreditation_date year:
+   if year is between 2013 and 2020:
+      keep lab_result_id, test_type, test_result, test_date, hospital_name, accreditation_date
+4. display everything that matched
+
+---
+Query 16 - doctor who wrote the most prescriptions
+Note: kept getting a group by error until I included first_name and last_name in the group by as well
+
+START
+  join doctors and prescriptions using doctor_id
+  group rows by doctor_id, first_name, last_name
+  count how many prescription_id each doctor has -> call it total
+  sort by total from highest to lowest
+  limit to just the top 1 row
+  print doctor_id, first_name, last_name, total
+END
+
+---
+Query 17 - doctors at the biggest hospital (most beds)
+// subqueries still confuse me a bit so writing this in two parts
+
+Part 1 (inner query):
+  scan hospitals table and find MAX(bed_count)
+
+Part 2 (main query):
+  join doctors and hospitals on hospital_id
+  keep rows where bed_count = the max value from Part 1
+  output doctor_id, first_name, last_name, hospital_name, bed_count
+
+---
+Query 18 - pre 2015 hospitals with emergency services
+Note: checked the sql dump and 1 = yes (available), 0 = no
+
+open hospitals table
+for each hospital:
+  if year(accreditation_date) < 2015 AND emergency_service_availability = 1 then
+      print hospital_name
+  end if
+end for
+
+---
+Query 19 - patients at hospitals with under 400 beds
+(last one for now, will come back and do 1-9 in another commit)
+
+1. join patients to doctors on doctor_id
+2. join doctors to hospitals on hospital_id
+3. filter where bed_count < 400
+4. show patient_id, first_name, last_name, hospital_name, bed_count
+

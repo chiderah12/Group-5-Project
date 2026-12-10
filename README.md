@@ -21,6 +21,22 @@ The main objectives of this task were:
 
 ---
 
+## Contributions
+As part of our collaborative coding project, we each took on individual roles to ensure the smooth completion of the project. By distributing tasks across the team, we were able to approach the project in a structured and efficient manner, from database design through to query development and testing. The following section provides an overview of each member's contributions and the work they completed throughout the project.
+
+| Name(s) | Responsibilities |
+|---------|------------------|
+| Chidera | Create group repository |
+| Chidera, Mahesh, Manasi | Develop MySQL queries |
+| Manasi | Manage database setup on SQL |
+| Maryam | Documentation: Meeting minutes, agendas, action plan |
+| Maryam | Generate datasets |
+| Maryam, Sona, Chidera | Create README file |
+| Manasi, Sona | Create pseudocode |
+| Sona | Create ERD | 
+
+---
+
 ## Repository Structure and Usage
 The repository has been organised to separate project documentation, datasets, database scripts, and supporting materials. 
 
@@ -55,22 +71,6 @@ To recreate the database:
 3. Execute the hospital_database.sql script
 4. Import the CSV datasets where required
 5. Run the SQL queries included in this README to reproduce the outputs and analysis generated during the project
-
----
-
-## Contributions
-As part of our collaborative coding project, we each took on individual roles to ensure the smooth completion of the project. By distributing tasks across the team, we were able to approach the project in a structured and efficient manner, from database design through to query development and testing. The following section provides an overview of each member's contributions and the work they completed throughout the project.
-
-| Name(s) | Responsibilities |
-|---------|------------------|
-| Chidera | Create group repository |
-| Chidera, Mahesh, Manasi | Develop MySQL queries |
-| Manasi | Manage database setup on SQL |
-| Maryam | Documentation: Meeting minutes, agendas, action plan |
-| Maryam | Generate datasets |
-| Maryam, Sona, Chidera | Create README file |
-| Manasi, Sona | Create pseudocode |
-| Sona | Create ERD | 
 
 ---
 

@@ -37,8 +37,8 @@ BEGIN
   USING patient ID
   LINK the prescriptions table with the medications table
   USING medication ID
-  ARRANGE the records alphabetically by patient last name
-  THEN by patient first name
+  ARRANGE the records alphabetically by patient first name
+  THEN by patient last name
   DISPLAY patient name, medication name and prescription date
 END
 ```

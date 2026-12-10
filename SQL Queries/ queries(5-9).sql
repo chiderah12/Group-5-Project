@@ -1,6 +1,6 @@
 USE hospital_database;
 
--- Add a new patient, registered with one of the doctors
+-- Query 5: Add a new patient, registered with one of the doctors
 --    (patients.doctor_id links the patient to their doctor)
 
 INSERT INTO patients (patient_id, doctor_id, first_name, last_name, date_of_birth, address) 
@@ -17,7 +17,7 @@ JOIN hospitals h ON h.hospital_id = d.hospital_id
 WHERE p.patient_id = 'P601';
 
 
--- Modify the address of an existing patient
+-- Query 6: Modify the address of an existing patient
 
 UPDATE patients
 SET address = '45 Elm Road, Exeter, Devon, EX4 7HH'
@@ -29,7 +29,7 @@ FROM patients
 WHERE patient_id = 'P001';
 
 
--- Mailing list : names and addresses of all patients
+-- Query 7: Mailing list : names and addresses of all patients
 --    registered to doctors based at ONE particular hospital
 
 SELECT CONCAT(p.first_name, ' ', p.last_name) AS patient_name,
@@ -41,7 +41,7 @@ WHERE h.hospital_name = 'Ashford General Hospital'
 ORDER BY p.last_name, p.first_name;
 
 
--- All doctors based at teaching hospitals that were
+-- Query 8: All doctors based at teaching hospitals that were
 --    accredited between 2015 and 2024 (inclusive)
 SELECT d.doctor_id,
        CONCAT(d.first_name, ' ', d.last_name) AS doctor_name,
@@ -53,7 +53,7 @@ WHERE h.hospital_type = 'Teaching'
   AND h.accreditation_date BETWEEN '2015-01-01' AND '2024-12-31'
 ORDER BY h.hospital_name, d.last_name;
 
--- List all patients who may have a particular disease 
+-- Query 9: List all patients who may have a particular disease 
 -- based on which medication they have been prescribed
 
 SELECT DISTINCT p.patient_id,

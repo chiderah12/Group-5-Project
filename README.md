@@ -150,19 +150,25 @@ Pseudocode is a basic version of an algorithm, using simple English statements a
 ### How to Write Pseudocode:
 The following set of keywords and convention is adopted in this project:
 
-BEGIN: Marks the start of an algorithm.
+- BEGIN: Marks the start of an algorithm.
+- INPUT:Receives information or values entered by the user.
+- SET: Assigns a value.
+- IDENTIFY: Finds a particular record using a specified value, such as a patient ID.
+- RETRIEVE: Obtains records from the database.
+- WHERE: Specifies the condition that records must satisfy.
+- FILTER: Selects records that meet specified conditions.
+- LINK: Represents relationships between database tables.
+- USING: Specifies the common field used to link two database tables.
+- ADD: Inserts a new record into a database table.
+- UPDATE: Modifies existing information in a database record.
+- COMBINE: Brings together information, such as a patient's first name and last name.
+- REMOVE: Eliminates unwanted records or duplicate results from the output.
+- ARRANGE: Organises records in a specified order.
+- SORT: Organises records according to specified fields, such as alphabetical order.
+- THEN: Indicates the next step or operation in a sequence.
+- DISPLAY: Presents information or results to the user.
+- END: Marks the end of an algorithm.
 
-END: Marks the end of an algorithm.
-
-SET: Assigns a value.
-
-RETRIEVE: Obtains records from the database.
-
-LINK: Represents relationships between database tables.
-
-ARRANGE: Organises records in a specified order.
-
-DISPLAY: Presents the information or results.
 
 ### Purpose of Pseudocode in This Project:
 In the current hospital database system, pseudocode has been applied to show the logical process through which the data from various database tables can be extracted, connected, sorted and displayed.

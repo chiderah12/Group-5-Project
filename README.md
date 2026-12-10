@@ -75,3 +75,14 @@ BEGIN
   DISPLAY patient name, medication name and prescription date
 END
 ```
+#Flowcharts
+Flowcharts are used in this project to diagrammatically show the processes, decisions and validations made during the implementation of the hospital database project. 
+The flowcharts that have been used in this project are of three types and include:
+Project Workflow:
+Shows the entire workflow of the project from understanding assignment instructions, designing ERD to database development, SQL query development and testing and finally writing on GitHub.
+
+Database Development:
+Shows all the process that are done during the creation of the hospital_database, definition of the database tables, keys and constraints, and validation of the tables and their relationship.
+
+Data Preparation and Validation:
+Describes how the fictional datasets are prepared, imported from the csv files and validated.

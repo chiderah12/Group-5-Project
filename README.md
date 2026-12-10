@@ -161,7 +161,7 @@ A many-to-many relationship cannot be stored directly in one table. Each junctio
 ---
 
 ## Pseudocode
-Pseudocode is a basic version of an algorithm, using simple English statements and programming constructs. Pseudocode is not a part of programming languages but is based on logic only.
+Pseudocode is a basic version of an algorithm, using simple English statements and programming constructs. Pseudocode is not a part of programming languages but is constructed based on logical thinking.
 
 ### How to Write Pseudocode:
 The following set of keywords and convention is adopted in this project:

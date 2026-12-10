@@ -6,7 +6,7 @@ Link to GitHub Repository: https://github.com/chiderah12/Group-5-Project.git
 ## Project Overview
 This project is Group 5's submission for the HPDM172 Computational Skills for Health and Life Sciences module.
 
-The project aimed to design and implement a relational hospital management database using MySQL, and curated the journey on GitHub. The mock database was created to model real-world regional-hospital records by storing and managing information relating to hospitals, doctors, patients, medications, prescriptions, diseases, appointments and laboratory results. All information is ficitional.
+The project aimed to design and implement a relational hospital management database using MySQL, and curated the journey on GitHub. The mock database was created to model real-world regional-hospital records by storing and managing information relating to hospitals, doctors, patients, medications, prescriptions, diseases, appointments and laboratory results. All information is fictional.
 
 The completed database supports a range of analytical and management tasks through SQL queries that retrieve, update, and analyse healthcare data.
 
@@ -157,7 +157,6 @@ A many-to-many relationship cannot be stored directly in one table. Each junctio
 - Table names are lowercase snake_case (for example `lab_results`).
 - Primary keys are named `<table>_id`, and foreign keys use the same name as the key they reference.
 - IDs are `VARCHAR(10)`, names and addresses are `VARCHAR`, dates are `DATE`, appointment times are `DATETIME`, bed count is `INT`, and the emergency service flag is `TINYINT(1)` (1 = available, 0 = unavailable).
-- `hospital_name` is unique, and all columns are (NOT NULL) except `accreditation_date`.
 
 ---
 

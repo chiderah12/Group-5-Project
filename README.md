@@ -119,7 +119,7 @@ The ERD is the planning and design document for the hospital database. It illust
 3. **Database → Reverse Engineer** was used to generate the ERD from the existing database, so the diagram matches the implemented tables, keys and relationships.
 4. The tables, columns and keys were reviewed, and the relationship lines were checked against the brief.
 5. The tables were arranged so the relationships are easy to read, and a title and legend were added.
-6. The diagram was exported as ERD_FINAL_1.pdf and saved in the repository.
+6. The diagram was exported as Planning Docs/ERD_FINAL_1.pdf and saved in the repository.
 
 ---
 

@@ -2,7 +2,7 @@ USE hospital_database;
 
 -- Query 1: To print a list of all doctors based at a particular hospital.
 SELECT * FROM doctors WHERE hospital_id = 'H006';
-
+ 
 -- Query 2:To print a list of all prescriptions for a particular patient, ordered by the prescription date.
 SELECT * FROM prescriptions
 WHERE patient_id = 'P106'

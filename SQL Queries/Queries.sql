@@ -81,8 +81,6 @@ JOIN diseases ds ON dm.disease_id = ds.disease_id
 WHERE ds.disease_name = 'Type 2 Diabetes'
 ORDER BY patient_name;
 
-USE hospital_database;
-
 --Query 10: doctors specialising in Asthma
 SELECT d.doctor_id, d.first_name, d.last_name, dis.disease_name
 FROM doctors d
@@ -91,7 +89,7 @@ INNER JOIN diseases dis ON dd.disease_id = dis.disease_id
 WHERE dis.disease_name = 'Asthma';
 
 -- Query 11: lab results for patients over 60
--- just subtracting birth year from current year to get rough age
+-- subtracting birth year from current year to get rough age
 SELECT l.lab_result_id, p.first_name, p.last_name, p.date_of_birth, l.test_type, l.test_result, l.test_date
 FROM lab_results l
 JOIN patients p on l.patient_id = p.patient_id
@@ -127,14 +125,14 @@ JOIN hospitals h on d.hospital_id = h.hospital_id
 WHERE h.hospital_name = 'Riverside University Hospital'
 ORDER BY m.medication_name;
 
--- Query 15 - lab results from hospitals accredited between 2013 and 2020
+-- Query 15: lab results from hospitals accredited between 2013 and 2020
 SELECT lr.lab_result_id, lr.test_type, lr.test_result, lr.test_date, h.hospital_name, h.accreditation_date
 FROM lab_results lr
 JOIN doctors d on lr.doctor_id = d.doctor_id
 JOIN hospitals h on d.hospital_id = h.hospital_id
 WHERE YEAR(h.accreditation_date) between 2013 and 2020;
 
---16) doctor who wrote the most prescriptions
+-- Query 16: doctor who wrote the most prescriptions
 SELECT d.doctor_id, d.first_name, d.last_name, COUNT(pr.prescription_id) AS total
 FROM doctors d
 JOIN prescriptions pr ON d.doctor_id = pr.doctor_id

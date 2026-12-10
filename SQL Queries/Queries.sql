@@ -81,7 +81,7 @@ JOIN diseases ds ON dm.disease_id = ds.disease_id
 WHERE ds.disease_name = 'Type 2 Diabetes'
 ORDER BY patient_name;
 
---Query 10: doctors specialising in Asthma
+-- Query 10: doctors specialising in Asthma
 SELECT d.doctor_id, d.first_name, d.last_name, dis.disease_name
 FROM doctors d
 INNER JOIN doctor_disease dd ON d.doctor_id = dd.doctor_id
@@ -89,7 +89,6 @@ INNER JOIN diseases dis ON dd.disease_id = dis.disease_id
 WHERE dis.disease_name = 'Asthma';
 
 -- Query 11: lab results for patients over 60
--- subtracting birth year from current year to get rough age
 SELECT l.lab_result_id, p.first_name, p.last_name, p.date_of_birth, l.test_type, l.test_result, l.test_date
 FROM lab_results l
 JOIN patients p on l.patient_id = p.patient_id
@@ -148,9 +147,9 @@ WHERE h.bed_count = (select max(bed_count) from hospitals);
 
 --  Query 18: hospitals accredited before 2015 with emergency services
 SELECT hospital_name FROM hospitals
-WHERE YEAR(accreditation_date) < 2015 AND emergency_service_availability = 0;
+WHERE YEAR(accreditation_date) < 2015 AND emergency_service_availability = 1;
 
---Query 19: patients registered with doctors at hospitals under 400 beds
+-- Query 19: patients registered with doctors at hospitals under 400 beds
 SELECT p.patient_id, p.first_name, p.last_name, h.hospital_name, h.bed_count
 FROM patients p
 JOIN doctors d ON p.doctor_id = d.doctor_id

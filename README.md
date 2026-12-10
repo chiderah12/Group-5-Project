@@ -87,7 +87,7 @@ To recreate the database:
 2. Create a new schema called hospital_database
 3. Execute the hospital_database.sql script
 4. Import the CSV datasets where required
-5. Run the SQL queries included in this README to reproduce the outputs and analysis generated during the project
+5. Run `SQL Queries/Queries.sql` to reproduce the outputs and analysis generated during the project
 
 ---
 
@@ -214,7 +214,7 @@ The following section presents the SQL queries contributed by each team member. 
 | 2 | `prescriptions_for_patient` | Lists one patient's prescriptions, oldest first, so their medication history can be reviewed. | 
 | 3 | `prescriptions_by_doctor` | Lists every prescription written by one doctor. | 
 | 4 | `all_prescriptions_by_patient_name` | Shows every prescription with the patient's name, medication and date, sorted alphabetically by patient first name. |
-| 5 | `new_patient_with_doctor` | Shows a newly registered patient with their doctor and hospital. | 
+| 5 | `new_patient_with_doctor` | Adds a new patient to the database and displays them with their doctor and hospital. | 
 | 6 | `modify_patient_address` | Updates an existing patient's address, then displays the updated record to confirm it. | 
 | 7 | `patient_addresses_for_hospital` | Lists the names and addresses of patients registered with doctors at one hospital | 
 | 8 | `doctors_at_teaching_hospitals_2015_2024` | Lists doctors at Teaching hospitals accredited between 2015 and 2024, with the hospital and accreditation date. |

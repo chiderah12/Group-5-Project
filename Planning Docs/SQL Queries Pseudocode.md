@@ -105,8 +105,9 @@ BEGIN
   DISPLAY patient ID, patient name and disease name
 END
 ```
-## Query 10: List all doctors who specialise in a particular disease
 
+## Query 10: List all doctors who specialise in a particular disease
+```
 BEGIN
 SET disease name to Asthma
 LINK doctors table with doctor_disease table using doctor ID
@@ -114,20 +115,20 @@ LINK doctor_disease table with diseases table using disease ID
 FILTER records where disease name matches Asthma
 DISPLAY doctor ID, first name, last name and disease name
 END
-
+```
 
 ## Query 11: List all lab results for patients over the age of 60
-
+```
 BEGIN
 LINK lab_results table with patients table using patient ID
 CALCULATE patient age by subtracting birth year from current year
 FILTER records where patient age is greater than 60
 DISPLAY lab result ID, patient first name, last name, date of birth, test type, test result and test date
 END
-
+```
 
 ## Query 12: List all appointments for a particular patient
-
+```
 BEGIN
 SET patient ID to P001
 LINK appointments table with patients table using patient ID
@@ -136,10 +137,10 @@ FILTER records where patient ID matches P001
 SORT results by appointment date and time
 DISPLAY appointment ID, patient name, doctor name and appointment date and time
 END
-
+```
 
 ## Query 13: List all appointments for a particular doctor
-
+```
 BEGIN
 SET doctor ID to D003
 LINK appointments table with doctors table using doctor ID
@@ -148,10 +149,10 @@ FILTER records where doctor ID matches D003
 SORT results by appointment date and time
 DISPLAY appointment ID, doctor name, patient name and appointment date and time
 END
-
+```
 
 ## Query 14: List prescriptions from a particular hospital ordered by medication name
-
+```
 BEGIN
 SET hospital name to Riverside University Hospital
 LINK prescriptions table with medications table using medication ID
@@ -164,20 +165,20 @@ COMBINE patient first name and last name into patient name
 SORT results alphabetically by medication name
 DISPLAY medication name, doctor name, patient name and hospital name
 END
-
+```
 
 ## Query 15: List all lab results from hospitals accredited between 2013 and 2020
-
+```
 BEGIN
 LINK lab_results table with doctors table using doctor ID
 LINK doctors table with hospitals table using hospital ID
 FILTER hospitals where accreditation year is between 2013 and 2020
 DISPLAY lab result ID, test type, test result, test date, hospital name and accreditation date
 END
-
+```
 
 ## Query 16: Identify the doctor who has written the most prescriptions
-
+```
 BEGIN
 LINK doctors table with prescriptions table using doctor ID
 GROUP records by doctor ID, first name and last name
@@ -186,33 +187,34 @@ SORT results by total prescriptions in descending order
 KEEP only the top 1 record
 DISPLAY doctor ID, first name, last name and total prescriptions
 END
-
+```
 
 ## Query 17: List all doctors at the hospital with the largest bed count
-
+```
 BEGIN
 FIND the maximum bed count from the hospitals table
 LINK doctors table with hospitals table using hospital ID
 FILTER records where hospital bed count matches the maximum bed count
 DISPLAY doctor ID, first name, last name, hospital name and bed count
 END
-
+```
 
 ## Query 18: List hospitals accredited before 2015 with emergency services
-
+```
 BEGIN
 RETRIEVE hospital names from the hospitals table
 FILTER records where accreditation year is before 2015
 AND emergency service availability is true
 DISPLAY the list of hospital names
 END
-
+```
 
 ## Query 19: List patients registered with doctors at hospitals with fewer than 400 beds
-
+```
 BEGIN
 LINK patients table with doctors table using doctor ID
 LINK doctors table with hospitals table using hospital ID
 FILTER records where hospital bed count is less than 400
 DISPLAY patient ID, first name, last name, hospital name and bed count
 END
+```

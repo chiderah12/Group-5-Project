@@ -13,7 +13,7 @@ END
 BEGIN
   SET patient ID to P106
   RETRIEVE all prescription records from the prescriptions table
-  WHERE patient ID matches 106
+  WHERE patient ID matches P106
   ARRANGE the prescription records by prescription date
   DISPLAY the list of prescriptions
 END

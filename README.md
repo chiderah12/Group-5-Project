@@ -22,18 +22,30 @@ The main objectives of this task were:
 ---
 
 ## Contributions
-As part of our collaborative coding project, we each took on individual roles to ensure the smooth completion of the project. By distributing tasks across the team, we were able to approach the project in a structured and efficient manner, from database design through to query development and testing. The following section provides an overview of each member's contributions and the work they completed throughout the project.
+As part of our collaborative coding project, we each took on individual roles to ensure the smooth completion of the project. By distributing tasks across the team, we were able to approach the project in a structured and efficient manner, from database design through to query development and testing. 
+
+To protect individual privacy, team members were anonymised throughout the project documentation. The table below provides a reference linking each anonymised team member to their corresponding University Student ID.
+
+| Reference | Student ID |
+|---------|------------------|
+| Student1 | 760088194 |
+| Student2 | 760088897 | 
+| Student3 | 760023556 | 
+| Student4 | 730099611 | 
+| Student5 | 760074934 | 
+
+The following section provides an overview of each member's contributions and the work they completed throughout the project.
 
 | Name(s) | Responsibilities |
 |---------|------------------|
-| Chidera | Create group repository |
-| Chidera, Mahesh, Manasi | Develop MySQL queries |
-| Manasi | Manage database setup on SQL |
-| Maryam | Documentation: Meeting minutes, agendas, action plan |
-| Maryam | Generate datasets |
-| Maryam, Sona, Chidera | Create README file |
-| Manasi, Sona | Create pseudocode |
-| Sona | Create ERD | 
+| Student1 | Create group repository |
+| Student1, Student2, Student3 | Develop MySQL queries |
+| Student3 | Manage database setup on SQL |
+| Student4 | Documentation: Meeting minutes, agendas, action plan |
+| Student4 | Generate datasets |
+| Student1, Student4, Student5 | Create README file |
+| Student2, Student3, Student5 | Create pseudocode |
+| Student5 | Create ERD | 
 
 ---
 

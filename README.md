@@ -186,7 +186,7 @@ In the current hospital database system, pseudocode has been applied to show the
 
 ---
 ## Flowcharts
-Flowcharts are used in this project to diagrammatically show the processes, decisions and validations made during the implementation of the hospital database project. 
+Flowcharts are used in this project to diagrammatically show the processes, decisions and validations made during the implementation of the hospital database project. The flowchart was created using draw.io.
 
 The flowcharts that have been used in this project are of three types:
 ### Project Workflow:

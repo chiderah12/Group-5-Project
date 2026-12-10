@@ -121,7 +121,7 @@ END
 ```
 BEGIN
 LINK lab_results table with patients table using patient ID
-CALCULATE patient age by subtracting birth year from current year
+CALCULATE patient age in full years from date of birth to current date
 FILTER records where patient age is greater than 60
 DISPLAY lab result ID, patient first name, last name, date of birth, test type, test result and test date
 END

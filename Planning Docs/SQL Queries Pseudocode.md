@@ -160,3 +160,50 @@ COMBINE patient first name and last name into patient name
 SORT results alphabetically by medication name
 DISPLAY medication name, doctor name, patient name and hospital name
 END
+
+Markdown
+## Query 15: List all lab results from hospitals accredited between 2013 and 2020
+BEGIN
+LINK lab_results table with doctors table using doctor ID
+LINK doctors table with hospitals table using hospital ID
+FILTER hospitals where accreditation year is between 2013 and 2020
+DISPLAY lab result ID, test type, test result, test date, hospital name and accreditation date
+END
+
+
+## Query 16: Identify the doctor who has written the most prescriptions
+BEGIN
+LINK doctors table with prescriptions table using doctor ID
+GROUP records by doctor ID, first name and last name
+COUNT total prescriptions for each doctor
+SORT results by total prescriptions in descending order
+KEEP only the top 1 record
+DISPLAY doctor ID, first name, last name and total prescriptions
+END
+
+
+## Query 17: List all doctors at the hospital with the largest bed count
+BEGIN
+FIND the maximum bed count from the hospitals table
+LINK doctors table with hospitals table using hospital ID
+FILTER records where hospital bed count matches the maximum bed count
+DISPLAY doctor ID, first name, last name, hospital name and bed count
+END
+
+
+## Query 18: List hospitals accredited before 2015 with emergency services
+BEGIN
+RETRIEVE hospital names from the hospitals table
+FILTER records where accreditation year is before 2015
+AND emergency service availability is true
+DISPLAY the list of hospital names
+END
+
+
+## Query 19: List patients registered with doctors at hospitals with fewer than 400 beds
+BEGIN
+LINK patients table with doctors table using doctor ID
+LINK doctors table with hospitals table using hospital ID
+FILTER records where hospital bed count is less than 400
+DISPLAY patient ID, first name, last name, hospital name and bed count
+END

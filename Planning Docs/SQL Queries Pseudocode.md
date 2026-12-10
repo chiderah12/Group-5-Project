@@ -105,8 +105,8 @@ BEGIN
   DISPLAY patient ID, patient name and disease name
 END
 ```
-Markdown
 ## Query 10: List all doctors who specialise in a particular disease
+
 BEGIN
 SET disease name to Asthma
 LINK doctors table with doctor_disease table using doctor ID
@@ -117,6 +117,7 @@ END
 
 
 ## Query 11: List all lab results for patients over the age of 60
+
 BEGIN
 LINK lab_results table with patients table using patient ID
 CALCULATE patient age by subtracting birth year from current year
@@ -126,6 +127,7 @@ END
 
 
 ## Query 12: List all appointments for a particular patient
+
 BEGIN
 SET patient ID to P001
 LINK appointments table with patients table using patient ID
@@ -137,6 +139,7 @@ END
 
 
 ## Query 13: List all appointments for a particular doctor
+
 BEGIN
 SET doctor ID to D003
 LINK appointments table with doctors table using doctor ID
@@ -148,6 +151,7 @@ END
 
 
 ## Query 14: List prescriptions from a particular hospital ordered by medication name
+
 BEGIN
 SET hospital name to Riverside University Hospital
 LINK prescriptions table with medications table using medication ID
@@ -161,8 +165,9 @@ SORT results alphabetically by medication name
 DISPLAY medication name, doctor name, patient name and hospital name
 END
 
-Markdown
+
 ## Query 15: List all lab results from hospitals accredited between 2013 and 2020
+
 BEGIN
 LINK lab_results table with doctors table using doctor ID
 LINK doctors table with hospitals table using hospital ID
@@ -172,6 +177,7 @@ END
 
 
 ## Query 16: Identify the doctor who has written the most prescriptions
+
 BEGIN
 LINK doctors table with prescriptions table using doctor ID
 GROUP records by doctor ID, first name and last name
@@ -183,6 +189,7 @@ END
 
 
 ## Query 17: List all doctors at the hospital with the largest bed count
+
 BEGIN
 FIND the maximum bed count from the hospitals table
 LINK doctors table with hospitals table using hospital ID
@@ -192,6 +199,7 @@ END
 
 
 ## Query 18: List hospitals accredited before 2015 with emergency services
+
 BEGIN
 RETRIEVE hospital names from the hospitals table
 FILTER records where accreditation year is before 2015
@@ -201,6 +209,7 @@ END
 
 
 ## Query 19: List patients registered with doctors at hospitals with fewer than 400 beds
+
 BEGIN
 LINK patients table with doctors table using doctor ID
 LINK doctors table with hospitals table using hospital ID

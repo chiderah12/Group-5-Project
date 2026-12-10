@@ -164,8 +164,6 @@ ARRANGE: Organises records in a specified order.
 
 DISPLAY: Presents the information or results.
 
-Indentation: Organises steps and shows the sequence of operations.
-
 ### Purpose of Pseudocode in This Project:
 In the current hospital database system, pseudocode has been applied to show the logical process through which the data from various database tables can be extracted, connected, sorted and displayed.
 

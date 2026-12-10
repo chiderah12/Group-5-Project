@@ -1,4 +1,4 @@
-﻿hospital_id,hospital_name,address,bed_count,hospital_type,accreditation_status,accreditation_date,has_emergency_services
+﻿hospital_id,hospital_name,address,bed_count,hospital_type,accreditation_status,accreditation_date,emergency_service_availability
 H001,Riverside University Hospital,"14 Willowbank Road, Exeter, Devon, EX2 7QN",850,Teaching,Accredited,16-06-18,Yes
 H002,Northfield General Hospital,"28 Meadow Lane, Leeds, West Yorkshire, LS8 4RP",420,General,Accredited,22-03-22,Yes
 H003,St Catherine's Specialist Hospital,"6 Rosewood Avenue, Bristol, BS5 9KT",280,Specialist,Accredited,10-09-21,No

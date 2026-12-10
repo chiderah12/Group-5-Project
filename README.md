@@ -203,55 +203,79 @@ Describes how the fictional datasets are prepared, imported from the csv files a
 ---
 
 ## SQL Queries
-The following section presents the SQL queries contributed by each team member. For each query, a brief explanation is provided to describe its purpose, and the information it retrieves from the database.
+The following section presents the SQL queries contributed by each team member. For each query, a brief explanation is provided to describe its purpose and the information it retrieves from the database.
 
+```sql
 USE hospital_database;
+```
 
-Query 1: This query prints a list of all doctors based at a particular hospital.
-SELECT * FROM doctors WHERE hospital_id = H006
+**Query 1:** Prints a list of all doctors based at a particular hospital.
+```sql
+SELECT *
+FROM doctors
+WHERE hospital_id = 'H006';
+```
 
-Query 2: This query prints a list of all prescriptions for a particular patient, ordered by the prescription date.
-SELECT * FROM prescriptions WHERE patient_id = 106
-ORDER BY prescription_date
+**Query 2:** Prints a list of all prescriptions for a particular patient, ordered by the prescription date.
+```sql
+SELECT *
+FROM prescriptions
+WHERE patient_id = 'P106'
+ORDER BY prescription_date;
+```
 
-Query 3: This query prints a list of all prescriptions that a particular doctor has prescribed.
-SELECT * FROM prescriptions WHERE doctor_id = D061
+**Query 3:** Prints a list of all prescriptions that a particular doctor has prescribed.
+```sql
+SELECT *
+FROM prescriptions
+WHERE doctor_id = 'D061';
+```
 
-Query 4: This query prints a table showing all prescriptions ordered by the patient name alphabetically.
+**Query 4:** Prints a table showing all prescriptions ordered by the patient name alphabetically.
+```sql
 SELECT patients.first_name, patients.last_name,
-                medications.medication_name, prescriptions.prescription_date
+       medications.medication_name, prescriptions.prescription_date
 FROM prescriptions, patients, medications
 WHERE prescriptions.patient_id = patients.patient_id
- AND prescriptions.medication_id = medications.medication_id
+  AND prescriptions.medication_id = medications.medication_id
 ORDER BY patients.last_name, patients.first_name;
+```
 
-Query 5: This query adds a new customer to the database, including being registered with one of the doctors. 
+**Query 5:** Verifies a newly added patient in the database, including their registered doctor and hospital.
+```sql
 SELECT p.patient_id, p.first_name, p.last_name, p.address,
        CONCAT(d.first_name, ' ', d.last_name) AS doctor_name,
        h.hospital_name
 FROM patients p
-JOIN doctors d ON d.doctor_id   = p.doctor_id
+JOIN doctors d ON d.doctor_id = p.doctor_id
 JOIN hospitals h ON h.hospital_id = d.hospital_id
 WHERE p.patient_id = 'P601';
+```
 
-Query 6: This query modifies the address details of an existing customer.
+**Query 6:** Modifies the address details of an existing patient and verifies the update.
+```sql
 UPDATE patients
 SET address = '45 Elm Road, Exeter, Devon, EX4 7HH'
-WHERE  patient_id = 'P001'; 
-SELECT  patient_id, first_name, last_name, address
-FROM patients
 WHERE patient_id = 'P001';
 
-Query 7: This query prints a list of all patient names and addresses for patients registered to doctors based at one particular hospital.
+SELECT patient_id, first_name, last_name, address
+FROM patients
+WHERE patient_id = 'P001';
+```
+
+**Query 7:** Prints a list of all patient names and addresses for patients registered to doctors based at one particular hospital.
+```sql
 SELECT CONCAT(p.first_name, ' ', p.last_name) AS patient_name,
        p.address
 FROM patients p
-JOIN doctors   d ON d.doctor_id   = p.doctor_id
+JOIN doctors d ON d.doctor_id = p.doctor_id
 JOIN hospitals h ON h.hospital_id = d.hospital_id
 WHERE h.hospital_name = 'Ashford General Hospital'
 ORDER BY p.last_name, p.first_name;
+```
 
-Query 8: This query prints a list of all doctors based at Teaching hospitals which were accredited between 2015-2024. 
+**Query 8:** Prints a list of all doctors based at Teaching hospitals accredited between 2015 and 2024.
+```sql
 SELECT d.doctor_id,
        CONCAT(d.first_name, ' ', d.last_name) AS doctor_name,
        h.hospital_name,
@@ -261,8 +285,10 @@ JOIN hospitals h ON h.hospital_id = d.hospital_id
 WHERE h.hospital_type = 'Teaching'
   AND h.accreditation_date BETWEEN '2015-01-01' AND '2024-12-31'
 ORDER BY h.hospital_name, d.last_name;
+```
 
-Query 9: This query lists all patients who may have a particular disease based on which medication they have been prescribed. 
+**Query 9:** Lists all patients who may have a particular disease based on which medication they have been prescribed.
+```sql
 SELECT DISTINCT p.patient_id,
        CONCAT(p.first_name, ' ', p.last_name) AS patient_name,
        ds.disease_name
@@ -273,78 +299,104 @@ JOIN disease_medication dm ON m.medication_id = dm.medication_id
 JOIN diseases ds ON dm.disease_id = ds.disease_id
 WHERE ds.disease_name = 'Type 2 Diabetes'
 ORDER BY patient_name;
+```
 
-Query 10: This query lists all doctors who specialize in a particular disease. 
+**Query 10:** Lists all doctors who specialize in a particular disease.
+```sql
 SELECT d.doctor_id, d.first_name, d.last_name, dis.disease_name
 FROM doctors d
 INNER JOIN doctor_disease dd ON d.doctor_id = dd.doctor_id
 INNER JOIN diseases dis ON dd.disease_id = dis.disease_id
 WHERE dis.disease_name = 'Asthma';
+```
 
-Query 11: This query lists all lab results for all patients over the age of 60.  
-select l.lab_result_id, p.first_name, p.last_name, p.date_of_birth, l.test_type, l.test_result, l.test_date
-from lab_results l
-join patients p on l.patient_id = p.patient_id
-where YEAR(CURDATE()) - YEAR(p.date_of_birth) > 60;
+**Query 11:** Lists all lab results for all patients over the age of 60.
+```sql
+SELECT l.lab_result_id, p.first_name, p.last_name, p.date_of_birth,
+       l.test_type, l.test_result, l.test_date
+FROM lab_results l
+JOIN patients p ON l.patient_id = p.patient_id
+WHERE YEAR(CURDATE()) - YEAR(p.date_of_birth) > 60;
+```
 
-Query 12: This query prints a list of all appointments for a given patient. 
-SELECT a.appointment_id, p.first_name, p.last_name, d.first_name, d.last_name, a.appointment_datetime
+**Query 12:** Prints a list of all appointments for a given patient.
+```sql
+SELECT a.appointment_id, p.first_name, p.last_name,
+       d.first_name, d.last_name, a.appointment_datetime
 FROM appointments a
 JOIN patients p ON a.patient_id = p.patient_id
 JOIN doctors d ON a.doctor_id = d.doctor_id
 WHERE p.patient_id = 'P001'
 ORDER BY a.appointment_datetime;
+```
 
-Query 13: This query prints a list of all appointments for a given doctor. 
-SELECT a.appointment_id, d.first_name, d.last_name, p.first_name, p.last_name, a.appointment_datetime
+**Query 13:** Prints a list of all appointments for a given doctor.
+```sql
+SELECT a.appointment_id, d.first_name, d.last_name,
+       p.first_name, p.last_name, a.appointment_datetime
 FROM appointments a
 JOIN doctors d ON a.doctor_id = d.doctor_id
 JOIN patients p ON a.patient_id = p.patient_id
 WHERE d.doctor_id = 'D003'
 ORDER BY a.appointment_datetime;
+```
 
-Query 14: This query prints all prescriptions made from a particular hospital ordered alphabetically by the name of the medication being prescribed.
+**Query 14:** Prints all prescriptions made from a particular hospital ordered alphabetically by the name of the medication being prescribed.
+```sql
 SELECT m.medication_name,
-CONCAT(d.first_name, ' ', d.last_name) as doctor_name,
-CONCAT(p.first_name, ' ', p.last_name) as patient_name,
-h.hospital_name
+       CONCAT(d.first_name, ' ', d.last_name) AS doctor_name,
+       CONCAT(p.first_name, ' ', p.last_name) AS patient_name,
+       h.hospital_name
 FROM prescriptions pr
 JOIN medications m ON pr.medication_id = m.medication_id
 JOIN doctors d ON pr.doctor_id = d.doctor_id
 JOIN patients p ON pr.patient_id = p.patient_id
 JOIN hospitals h ON d.hospital_id = h.hospital_id
-WHERE h.hospital_name = 'Riverside Hospital'
+WHERE h.hospital_name = 'Riverside University Hospital'
 ORDER BY m.medication_name;
+```
 
-Query 15: This query prints a list of all lab results from all hospitals that were accredited between 2013 2020. Identify which doctor has made the most prescriptions. 
-select lr.lab_result_id, lr.test_type, lr.test_result, lr.test_date, h.hospital_name, h.accreditation_date
-from lab_results lr
-join doctors d on lr.doctor_id = d.doctor_id
-join hospitals h on d.hospital_id = h.hospital_id
-where YEAR(h.accreditation_date) between 2013 and 2020;
+**Query 15:** Prints a list of all lab results from all hospitals that were accredited between 2013 and 2020.
+```sql
+SELECT lr.lab_result_id, lr.test_type, lr.test_result, lr.test_date,
+       h.hospital_name, h.accreditation_date
+FROM lab_results lr
+JOIN doctors d ON lr.doctor_id = d.doctor_id
+JOIN hospitals h ON d.hospital_id = h.hospital_id
+WHERE YEAR(h.accreditation_date) BETWEEN 2013 AND 2020;
+```
 
-Query 16: This query prints the name of the doctor who has made the most prescriptions.
+**Query 16:** Prints the name of the doctor who has made the most prescriptions.
+```sql
 SELECT d.doctor_id, d.first_name, d.last_name, COUNT(pr.prescription_id) AS total
 FROM doctors d
 JOIN prescriptions pr ON d.doctor_id = pr.doctor_id
 GROUP BY d.doctor_id, d.first_name, d.last_name
 ORDER BY total DESC
 LIMIT 1;
+```
 
-Query 17: This query prints a list of all doctors at the hospital with biggest size (number of beds). 
-select d.doctor_id, d.first_name, d.last_name, h.hospital_name, h.bed_count
-from doctors d
-join hospitals h on d.hospital_id = h.hospital_id
-where h.bed_count = (select max(bed_count) from hospitals);
+**Query 17:** Prints a list of all doctors at the hospital with the biggest size (number of beds).
+```sql
+SELECT d.doctor_id, d.first_name, d.last_name, h.hospital_name, h.bed_count
+FROM doctors d
+JOIN hospitals h ON d.hospital_id = h.hospital_id
+WHERE h.bed_count = (SELECT MAX(bed_count) FROM hospitals);
+```
 
-Query 18: This query prints a list of all hospital names which were accredited prior to 2015 and do have Emergency Service facilities. 
-SELECT hospital_name FROM hospitals
-WHERE YEAR(accreditation_date) < 2015 AND emergency_service_availability = 1;
+**Query 18:** Prints a list of all hospital names which were accredited prior to 2015 and have Emergency Service facilities.
+```sql
+SELECT hospital_name
+FROM hospitals
+WHERE YEAR(accreditation_date) < 2015
+  AND emergency_service_availability = 1;
+```
 
-Query 19: This query prints a list of patients registered with doctors who are based at hospital with < 400 beds.
+**Query 19:** Prints a list of patients registered with doctors who are based at a hospital with fewer than 400 beds.
+```sql
 SELECT p.patient_id, p.first_name, p.last_name, h.hospital_name, h.bed_count
 FROM patients p
 JOIN doctors d ON p.doctor_id = d.doctor_id
 JOIN hospitals h ON d.hospital_id = h.hospital_id
 WHERE h.bed_count < 400;
-
+```

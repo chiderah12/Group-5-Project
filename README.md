@@ -169,9 +169,22 @@ The following set of keywords and convention is adopted in this project:
 - DISPLAY: Presents information or results to the user.
 - END: Marks the end of an algorithm.
 
-
 ### Purpose of Pseudocode in This Project:
 In the current hospital database system, pseudocode has been applied to show the logical process through which the data from various database tables can be extracted, connected, sorted and displayed.
+
+---
+## Flowcharts
+Flowcharts are used in this project to diagrammatically show the processes, decisions and validations made during the implementation of the hospital database project. 
+
+The flowcharts that have been used in this project are of three types:
+### Project Workflow:
+Shows the entire workflow of the project from understanding assignment instructions, designing ERD to database development, SQL query development and testing and finally writing on GitHub.
+
+### Database Development:
+Shows all the process that are done during the creation of the hospital_database, definition of the database tables, keys and constraints, and validation of the tables and their relationship.
+
+### Data Preparation and Validation:
+Describes how the fictional datasets are prepared, imported from the csv files and validated.
 
 ---
 
@@ -179,6 +192,7 @@ In the current hospital database system, pseudocode has been applied to show the
 The following section presents the SQL queries contributed by each team member. For each query, a brief explanation is provided to describe its purpose, and the information it retrieves from the database.
 
 USE hospital_database;
+
 Query 1: This query prints a list of all doctors based at a particular hospital.
 SELECT * FROM doctors WHERE hospital_id = H006
 

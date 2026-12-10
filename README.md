@@ -116,7 +116,7 @@ The ERD is the planning and design document for the hospital database. It illust
 ### How the ERD was created
 1. The database was imported into MySQL Workbench 8.0.
 2. The schema containing the hospital tables was selected.
-3. **Database → Reverse Engineer** was used to generate the ERD from the existing database.
+3. Database → Reverse Engineer was used to generate the ERD from the existing database.
 4. The tables, columns and keys were reviewed, and the relationship lines were checked against the brief.
 5. The tables were arranged so the relationships are easy to read, and a title and legend were added.
 6. The diagram was exported as Planning Docs/ERD_FINAL_1.pdf and saved in the repository.

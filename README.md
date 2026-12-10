@@ -1,6 +1,8 @@
 # Collaborative Coding Project: Group 5
 # Hospital Management Database
 
+Link to GitHub Repository: https://github.com/chiderah12/Group-5-Project.git
+
 ## Project Overview
 This project is Group 5's submission for the HPDM172 Computational Skills for Health and Life Sciences module.
 

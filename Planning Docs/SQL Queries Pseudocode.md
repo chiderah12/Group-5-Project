@@ -11,7 +11,7 @@ END
 ## Query 2: Display Prescriptions for a Particular Patient
 ```
 BEGIN
-  SET patient ID to 106
+  SET patient ID to P106
   RETRIEVE all prescription records from the prescriptions table
   WHERE patient ID matches 106
   ARRANGE the prescription records by prescription date

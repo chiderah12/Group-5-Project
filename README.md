@@ -72,8 +72,9 @@ The key files and folders are outlined below:
 | README.md | Project documentation, including database design, contributions, and SQL query explanations |
 | TeamPortfolio/agendas/ | Meeting agendas outlining discussion topics and task planning |
 | TeamPortfolio/minutes/ | Meeting minutes documenting team discussions and decisions |
-| Planning Docs/ERD_FINAL_1/Flowcharts | Entity Relationship Diagram and supporting database design documentation |
+| Planning Docs/ERD_FINAL_1 | Entity Relationship Diagram and supporting database design documentation |
 | Planning Docs/SQL Queries Pseudocode.md | Planning documents outlining the logic and structure of the SQL solutions |
+| Planning Docs/Flowcharts.pdf | Visualises workflows, decision points, and key database processes before implementation. |
 | datasets/hospital_database.sql | MySQL script used to create and populate the hospital management database |
 | datasets/CSV files/ | CSV files used to populate the database tables |
 | AI Declaration/ | Student Generative AI Declaration Form submitted as part of the assessment requirements | 
@@ -103,7 +104,7 @@ The database consisted of the following tables;
 | `medications` | Stores ID numbers for available medication |
 | `diseases` | Stores ID numbers for known diseases in these hospitals |
 | `prescriptions` | Records prescription ID numbers, patient affected, doctor advised, medication prescribed and date |
-| `appointments` | Stores a record of upcoming appointments within the next 3 months: appointment ID, patient, doctor and date+time of the appointment |
+| `appointments` | Stores a record of upcoming appointments: appointment ID, patient, doctor and date+time of the appointment |
 | `lab_results` | Stores a record of lab tests run for a specific hospital. Includes patient and doctor information, test type, result and date conducted |
 | `doctor_disease` | Lists which doctor specialises in which known disease |
 | `disease_medication` | Lists the medications associated with known diseases |

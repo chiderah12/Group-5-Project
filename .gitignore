@@ -1,1 +1,18 @@
+# macOS system files
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# MySQL Workbench & database temp files
+*.bak
+*.mwb.bak
+*.log
+
+# Editor / IDE directories
+.vscode/
+.idea/

@@ -116,7 +116,7 @@ The ERD is the planning and design document for the hospital database. It illust
 ### How the ERD was created
 1. The database was imported into MySQL Workbench 8.0.
 2. The schema containing the hospital tables was selected.
-3. **Database → Reverse Engineer** was used to generate the ERD from the existing database, so the diagram matches the implemented tables, keys and relationships.
+3. **Database → Reverse Engineer** was used to generate the ERD from the existing database.
 4. The tables, columns and keys were reviewed, and the relationship lines were checked against the brief.
 5. The tables were arranged so the relationships are easy to read, and a title and legend were added.
 6. The diagram was exported as Planning Docs/ERD_FINAL_1.pdf and saved in the repository.
@@ -161,6 +161,9 @@ A many-to-many relationship cannot be stored directly in one table. Each junctio
 ## Pseudocode
 Pseudocode is a basic version of an algorithm, using simple English statements and programming constructs. Pseudocode is not a part of programming languages but is constructed based on logical thinking.
 
+### Purpose of Pseudocode in This Project:
+In the current hospital database system, pseudocode has been applied to show the logical process through which the data from various database tables can be retrieved, connected, sorted and displayed.
+
 ### How to Write Pseudocode:
 The following set of keywords and convention is adopted in this project:
 
@@ -183,10 +186,8 @@ The following set of keywords and convention is adopted in this project:
 - DISPLAY: Presents information or results to the user.
 - END: Marks the end of an algorithm.
 
-### Purpose of Pseudocode in This Project:
-In the current hospital database system, pseudocode has been applied to show the logical process through which the data from various database tables can be extracted, connected, sorted and displayed.
-
 ---
+
 ## Flowcharts
 Flowcharts are used in this project to diagrammatically show the processes, decisions and validations made during the implementation of the hospital database project. The flowcharts were created using draw.io.
 

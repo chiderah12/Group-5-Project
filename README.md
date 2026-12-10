@@ -226,4 +226,4 @@ The following section presents the SQL queries contributed by each team member. 
 | 16 | `doctor_with_most_prescriptions` | Counts each doctor's prescriptions and returns the doctor who has written the most. | 
 | 17 | `doctors_at_biggest_hospital` | Lists all doctors who work at the hospital with the most beds. |
 | 18 | `hospitals_accredited_before_2015_with_emergency` | Lists hospitals accredited before 2015 that have emergency service facilities. |
-| 19 | `patients_of_hospitals_under_400_beds`
+| 19 | `patients_of_hospitals_under_400_beds` | Lists patients registered with doctors at hospitals that have fewer than 400 beds, with the hospital and its bed count. |

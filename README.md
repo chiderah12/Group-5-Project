@@ -6,7 +6,7 @@ Link to GitHub Repository: https://github.com/chiderah12/Group-5-Project.git
 ## Project Overview
 This project is Group 5's submission for the HPDM172 Computational Skills for Health and Life Sciences module.
 
-The project aimed to design and implement a relational hospital management database using MySQL, and curated the journey on GitHub. The mock database was created to model real-world regional-hospital records by storing and managing information relating to hospitals, doctors, patients, medications, prescriptions, diseases, appointments and laboratory results. All information is ficitional.
+The project aimed to design and implement a relational hospital management database using MySQL, and curated the journey on GitHub. The mock database was created to model real-world regional-hospital records by storing and managing information relating to hospitals, doctors, patients, medications, prescriptions, diseases, appointments and laboratory results. All information is fictional.
 
 The completed database supports a range of analytical and management tasks through SQL queries that retrieve, update, and analyse healthcare data.
 

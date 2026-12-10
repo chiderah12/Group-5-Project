@@ -72,7 +72,7 @@ The key files and folders are outlined below:
 | README.md | Project documentation, including database design, contributions, and SQL query explanations |
 | TeamPortfolio/agendas/ | Meeting agendas outlining discussion topics and task planning |
 | TeamPortfolio/minutes/ | Meeting minutes documenting team discussions and decisions |
-| Planning Docs/ERD_FINAL_1 | Entity Relationship Diagram and supporting database design documentation |
+| Planning Docs/ERD_FINAL_1/Flowcharts | Entity Relationship Diagram and supporting database design documentation |
 | Planning Docs/SQL Queries Pseudocode.md | Planning documents outlining the logic and structure of the SQL solutions |
 | datasets/hospital_database.sql | MySQL script used to create and populate the hospital management database |
 | datasets/CSV files/ | CSV files used to populate the database tables |
